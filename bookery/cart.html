@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart — Bookery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="home.html" class="logo">BOOKERY</a>
+        <nav class="nav" id="mainNav">
+          <a href="home.html">Home</a>
+          <a href="premium.html">Premium</a>
+          <a href="cart.html" class="active">Cart</a>
+        </nav>
+        <div class="nav-icons">
+          <a href="cart.html" class="icon-btn active" id="cartBtn" title="Cart" data-protect="true">
+            🛒 <span class="cart-badge" id="cartBadge">0</span>
+          </a>
+          <a href="#" class="icon-btn" id="accountBtn" title="Account">👤</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Your Shopping Cart</h1>
+      <p>Review your selected books and proceed to checkout securely</p>
+    </div>
+  </section>
+
+  <div class="page-container">
+    <div class="container">
+      <div class="cart-container" id="cartContent">
+      </div>
+    </div>
+  </div>
+
+  <div class="login-overlay" id="loginOverlay">
+    <div class="login-box">
+      <span class="close-btn" id="closeLogin">&times;</span>
+      <h2>Login Required</h2>
+      <p>Please log in to view your cart. Session expires in 30 seconds.</p>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="login.html" class="btn btn-primary" style="padding: 0.8rem 2rem;">Go to Login</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Bookery. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Premium Plans — Bookery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="home.html" class="logo">BOOKERY</a>
+        <nav class="nav" id="mainNav">
+          <a href="home.html">Home</a>
+          <a href="premium.html" class="active">Premium</a>
+        </nav>
+        <div class="nav-icons">
+          <a href="cart.html" class="icon-btn" id="cartBtn" title="Cart" data-protect="true">
+            🛒 <span class="cart-badge" id="cartBadge">0</span>
+          </a>
+          <a href="#" class="icon-btn" id="accountBtn" title="Account">👤</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="premium-header">
+    <div class="container">
+      <h1>Unlock Premium Reading</h1>
+      <p>Access thousands of books across all genres with exclusive benefits</p>
+    </div>
+  </div>
+  
+  <div class="page-container">
+    <div class="container">
+      <div class="pricing-grid">
+        <!-- Free Plan -->
+        <div class="pricing-card">
+          <div class="plan-name">Free</div>
+          <div class="plan-price">$0</div>
+          <div class="plan-period">forever</div>
+          <ul class="plan-features">
+            <li>100+ free books</li>
+            <li>Basic reading features</li>
+            <li>Community access</li>
+            <li>Weekly recommendations</li>
+          </ul>
+          <a href="home.html" class="btn btn-outline btn-full">Start Reading</a>
+        </div>
+        
+        <div class="pricing-card">
+          <div class="plan-name">Monthly</div>
+          <div class="plan-price">$9<span style="font-size: 1.5rem;">.99</span></div>
+          <div class="plan-period">per month</div>
+          <ul class="plan-features">
+            <li>Unlimited book access</li>
+            <li>Download for offline</li>
+            <li>Ad-free reading</li>
+            <li>Cancel anytime</li>
+          </ul>
+          <button class="btn btn-primary btn-full add-to-cart" data-plan="monthly" data-protect="true">Get Started</button>
+        </div>
+        
+        <div class="pricing-card featured">
+          <div class="featured-badge">MOST POPULAR</div>
+          <div class="plan-name">Annual</div>
+          <div class="plan-price">$99<span style="font-size: 1.5rem;">.99</span></div>
+          <div class="plan-period">per year (save 17%)</div>
+          <ul class="plan-features">
+            <li>Everything in Monthly</li>
+            <li>Early access to new books</li>
+            <li>Exclusive author Q&As</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn btn-primary btn-full add-to-cart" data-plan="annual" data-protect="true">Get Annual Plan</button>
+        </div>
+      </div>
+      
+      <section class="premium-features">
+        <h2 class="section-title">Why Go Premium?</h2>
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon">📚</div>
+            <div>
+              <h3>Unlimited Library</h3>
+              <p>Access 50,000+ books across every genre, from bestsellers to niche titles.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">📱</div>
+            <div>
+              <h3>Read Anywhere</h3>
+              <p>Sync across all devices. Continue reading exactly where you left off.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h3>Lightning Fast</h3>
+              <p>Instant access with no buffering. Download for offline reading.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="login-overlay" id="loginOverlay">
+    <div class="login-box">
+      <span class="close-btn" id="closeLogin">&times;</span>
+      <h2>Login Required</h2>
+      <p>Please log in to access premium plans. Session expired after 30 seconds.</p>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="login.html" class="btn btn-primary" style="padding: 0.8rem 2rem;">Go to Login</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Bookery. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
